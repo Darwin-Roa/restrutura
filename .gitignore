@@ -1,0 +1,34 @@
+/skills/
+/scratch/
+/.gemini/
+.vscode/
+GEMINI.md
+CLAUDE.md
+superpowers.zip
+
+*.bat
+*.log
+composer.phar
+
+# Ignorar dependencias
+node_modules/
+/frontend/node_modules/
+/backend-php/vendor/
+
+# Ignorar variables de entorno y scripts de despliegue
+*.env
+!.env.example
+remote_fix.env
+deploy_ftp.js
+/frontend/.env
+/frontend/.env.local
+/backend-php/.env
+
+# Si hay base de datos local de SQLite o similares
+*.sqlite
+*.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.sql
