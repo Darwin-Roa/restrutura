@@ -14,7 +14,11 @@ composer.phar
 /frontend/node_modules/
 /backend-php/vendor/
 
-# Ignorar variables de entorno
+# Ignorar variables de entorno y scripts de despliegue
+*.env
+!.env.example
+remote_fix.env
+deploy_ftp.js
 /frontend/.env
 /frontend/.env.local
 /backend-php/.env
