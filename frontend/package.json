@@ -18,7 +18,7 @@
     "react-chartjs-2": "^5.3.1",
     "react-dom": "^19.2.4",
     "react-is": "^19.2.6",
-    "react-router-dom": "^7.14.0",
+    "react-router-dom": "^7.18.7",
     "recharts": "^3.8.1",
     "tailwindcss": "^4.2.2"
   },
